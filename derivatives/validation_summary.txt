@@ -1,0 +1,14 @@
+--- Validation Summary ---
+Total issues: 1971
+By severity:
+  ERROR: 729
+  WARNING: 1161
+  INFO: 81
+By validator:
+  nwbinspector: 1161
+  pynwb: 729
+  dandi: 81
+By standard:
+  N/A: 1161
+  NWB: 729
+  DANDI-LAYOUT: 81
