@@ -1,0 +1,278 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-26 13:46:02,453 [    INFO] Validating 81 files
+2026-12-26 13:46:23,360 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:46:23,545 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:46:24,107 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:46:25,074 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:46:25,693 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:46:26,637 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:46:32,117 [    INFO] [1/81] sub-1223010848/sub-1223010848_ses-1223715204_icephys.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:46:33,052 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:46:33,336 [    INFO] [2/81] sub-1223010848/sub-1223010848_ses-1223503435_icephys.nwb: 15 issues
+2026-12-26 13:46:33,719 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:46:34,065 [    INFO] [3/81] sub-1223010848/sub-1223010848_ses-1223243222_icephys.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:46:36,179 [    INFO] [4/81] sub-1257702203/sub-1257702203_ses-1258178783_icephys.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:46:37,418 [    INFO] [5/81] sub-1223010848/sub-1223010848_ses-1223227726_icephys.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:46:40,403 [    INFO] [6/81] sub-1273579455/sub-1273579455_ses-1276530665_icephys.nwb: 24 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:46:53,854 [    INFO] [7/81] sub-1257702203/sub-1257702203_ses-1258197823_icephys.nwb: 30 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:46:54,778 [    INFO] [8/81] sub-1257702203/sub-1257702203_ses-1261468649_icephys.nwb: 31 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:47:00,423 [    INFO] [9/81] sub-1273579455/sub-1273579455_ses-1276511668_icephys.nwb: 24 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:47:14,600 [    INFO] [10/81] sub-1273579455/sub-1273579455_ses-1276753623_icephys.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:47:17,730 [    INFO] [11/81] sub-1273579455/sub-1273579455_ses-1273690526_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:47:21,670 [    INFO] [12/81] sub-1273579455/sub-1273579455_ses-1276787566_icephys.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:47:22,745 [    INFO] [13/81] sub-1273579455/sub-1273579455_ses-1276753589_icephys.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:47:24,567 [    INFO] [14/81] sub-1273579455/sub-1273579455_ses-1273868817_icephys.nwb: 24 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:47:31,933 [    INFO] [15/81] sub-1273579455/sub-1273579455_ses-1276732629_icephys.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:47:33,386 [    INFO] [16/81] sub-1273579455/sub-1273579455_ses-1276562308_icephys.nwb: 28 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:47:38,486 [    INFO] [17/81] sub-1273579455/sub-1273579455_ses-1273865083_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:47:44,445 [    INFO] [18/81] sub-1273579455/sub-1273579455_ses-1273910646_icephys.nwb: 24 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:47:49,235 [    INFO] [19/81] sub-1273579455/sub-1273579455_ses-1273692480_icephys.nwb: 29 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:47:59,777 [    INFO] [20/81] sub-1273579455/sub-1273579455_ses-1273706770_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:48:04,635 [    INFO] [21/81] sub-1273579455/sub-1273579455_ses-1273682633_icephys.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:48:07,293 [    INFO] [22/81] sub-1273579455/sub-1273579455_ses-1273915506_icephys.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:48:08,378 [    INFO] [23/81] sub-1273579455/sub-1273579455_ses-1276923441_icephys.nwb: 30 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:48:08,815 [    INFO] [24/81] sub-1273579455/sub-1273579455_ses-1276727897_icephys.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:48:22,226 [    INFO] [25/81] sub-1273579455/sub-1273579455_ses-1276930214_icephys.nwb: 36 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:48:29,757 [    INFO] [26/81] sub-1273579455/sub-1273579455_ses-1273689643_icephys.nwb: 24 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:48:34,643 [    INFO] [27/81] sub-1273579455/sub-1273579455_ses-1274110389_icephys.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:48:39,273 [    INFO] [28/81] sub-1273579455/sub-1273579455_ses-1276742740_icephys.nwb: 41 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:48:48,652 [    INFO] [29/81] sub-1273579455/sub-1273579455_ses-1276935631_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:48:53,306 [    INFO] [30/81] sub-1273579455/sub-1273579455_ses-1274073139_icephys.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:48:58,643 [    INFO] [31/81] sub-1273579455/sub-1273579455_ses-1276792938_icephys.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:49:01,498 [    INFO] [32/81] sub-1273579455/sub-1273579455_ses-1276544893_icephys.nwb: 32 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:49:05,329 [    INFO] [33/81] sub-1273579455/sub-1273579455_ses-1273921218_icephys.nwb: 17 issues
+2026-12-26 13:49:05,812 [    INFO] [34/81] sub-1273579455/sub-1273579455_ses-1276524670_icephys.nwb: 37 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:49:08,017 [    INFO] [35/81] sub-1273579455/sub-1273579455_ses-1274063537_icephys.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:49:13,296 [    INFO] [36/81] sub-1273579455/sub-1273579455_ses-1273912955_icephys.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:49:23,299 [    INFO] [37/81] sub-1273579455/sub-1273579455_ses-1276758066_icephys.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:49:25,823 [    INFO] [38/81] sub-1273579455/sub-1273579455_ses-1276787598_icephys.nwb: 32 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:49:29,367 [    INFO] [39/81] sub-1273579455/sub-1273579455_ses-1276518238_icephys.nwb: 34 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:49:37,987 [    INFO] [40/81] sub-1273579455/sub-1273579455_ses-1273917690_icephys.nwb: 27 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:49:42,485 [    INFO] [41/81] sub-1273579455/sub-1273579455_ses-1276917495_icephys.nwb: 27 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:49:43,143 [    INFO] [42/81] sub-1273579455/sub-1273579455_ses-1276542899_icephys.nwb: 27 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:49:45,371 [    INFO] [43/81] sub-1273579455/sub-1273579455_ses-1276747025_icephys.nwb: 28 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:49:50,672 [    INFO] [44/81] sub-1273579455/sub-1273579455_ses-1273885710_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:49:52,981 [    INFO] [45/81] sub-1273579455/sub-1273579455_ses-1273703194_icephys.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:49:53,182 [    INFO] [46/81] sub-1273579455/sub-1273579455_ses-1276554927_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:49:59,261 [    INFO] [47/81] sub-1273579455/sub-1273579455_ses-1276554170_icephys.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:50:07,097 [    INFO] [48/81] sub-1285385365/sub-1285385365_ses-1285490537_icephys.nwb: 20 issues
+2026-12-26 13:50:07,218 [    INFO] [49/81] sub-1285385365/sub-1285385365_ses-1285488120_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:50:15,163 [    INFO] [50/81] sub-1285385365/sub-1285385365_ses-1285489300_icephys.nwb: 24 issues
+2026-12-26 13:50:15,219 [    INFO] [51/81] sub-1271976045/sub-1271976045_ses-1272296479_icephys.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:50:17,687 [    INFO] [52/81] sub-1285385365/sub-1285385365_ses-1285458210_icephys.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:50:22,522 [    INFO] [53/81] sub-1271976045/sub-1271976045_ses-1272635325_icephys.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:50:33,785 [    INFO] [54/81] sub-1285385365/sub-1285385365_ses-1285482175_icephys.nwb: 43 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:50:37,347 [    INFO] [55/81] sub-1271976045/sub-1271976045_ses-1272063246_icephys.nwb: 17 issues
+2026-12-26 13:50:37,442 [    INFO] [56/81] sub-1271976045/sub-1271976045_ses-1272306985_icephys.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:50:39,875 [    INFO] [57/81] sub-1271976045/sub-1271976045_ses-1272076961_icephys.nwb: 31 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:50:44,946 [    INFO] [58/81] sub-1271976045/sub-1271976045_ses-1272223005_icephys.nwb: 20 issues
+2026-12-26 13:50:45,055 [    INFO] [59/81] sub-1271976045/sub-1271976045_ses-1272218695_icephys.nwb: 22 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:50:53,993 [    INFO] [60/81] sub-1271976045/sub-1271976045_ses-1272088184_icephys.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:50:57,984 [    INFO] [61/81] sub-1271976045/sub-1271976045_ses-1272651643_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:50:58,922 [    INFO] [62/81] sub-1271976045/sub-1271976045_ses-1272623892_icephys.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:50:59,569 [    INFO] [63/81] sub-1271976045/sub-1271976045_ses-1272239622_icephys.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:51:03,745 [    INFO] [64/81] sub-1244263408/sub-1244263408_ses-1244530162_icephys.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:51:06,183 [    INFO] [65/81] sub-1271976045/sub-1271976045_ses-1272631065_icephys.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:51:17,723 [    INFO] [66/81] sub-1271976045/sub-1271976045_ses-1272251612_icephys.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:51:22,329 [    INFO] [67/81] sub-1278167980/sub-1278167980_ses-1279230832_icephys.nwb: 16 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:51:26,004 [    INFO] [68/81] sub-1244263408/sub-1244263408_ses-1244522502_icephys.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:51:33,994 [    INFO] [69/81] sub-1244263408/sub-1244263408_ses-1245564419_icephys.nwb: 26 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:51:37,600 [    INFO] [70/81] sub-1256313642/sub-1256313642_ses-1256435784_icephys.nwb: 22 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:51:42,709 [    INFO] [71/81] sub-1278167980/sub-1278167980_ses-1279871851_icephys.nwb: 37 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:51:43,065 [    INFO] [72/81] sub-1278167980/sub-1278167980_ses-1278397808_icephys.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:51:49,556 [    INFO] [73/81] sub-1278167980/sub-1278167980_ses-1278453111_icephys.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:51:59,016 [    INFO] [74/81] sub-1278167980/sub-1278167980_ses-1278392585_icephys.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:51:59,533 [    INFO] [75/81] sub-1278167980/sub-1278167980_ses-1278445471_icephys.nwb: 20 issues
+2026-12-26 13:51:59,746 [    INFO] [76/81] sub-1278167980/sub-1278167980_ses-1279934483_icephys.nwb: 11 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:52:01,095 [    INFO] [77/81] sub-1278167980/sub-1278167980_ses-1278417121_icephys.nwb: 34 issues
+2026-12-26 13:52:01,290 [    INFO] [78/81] sub-1278167980/sub-1278167980_ses-1278454238_icephys.nwb: 30 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:52:12,044 [    INFO] [79/81] sub-1278167980/sub-1278167980_ses-1278403621_icephys.nwb: 31 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:52:14,349 [    INFO] [80/81] sub-1278167980/sub-1278167980_ses-1278458239_icephys.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-26 13:52:17,023 [    INFO] [81/81] sub-1278167980/sub-1278167980_ses-1278407778_icephys.nwb: 18 issues
+2026-12-26 13:52:18,891 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1971
+By severity:
+  ERROR: 729
+  WARNING: 1161
+  INFO: 81
+By validator:
+  nwbinspector: 1161
+  pynwb: 729
+  dandi: 81
+By standard:
+  N/A: 1161
+  NWB: 729
+  DANDI-LAYOUT: 81
+2026-12-26 13:52:18,893 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.46.00Z-3854.log
+2026-12-26 13:52:19,876 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.52.19Z-23292.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
